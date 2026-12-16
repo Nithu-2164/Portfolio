@@ -16,6 +16,8 @@ const projects = [
     ],
     arch: 'Google ADK agent architecture with ParallelAgent for concurrent processing. History summarization agent compacts conversation for context window management.',
     tags: ['Claude via Bedrock', 'Google ADK', 'Angular', 'Flutter', 'pgvector', 'Langfuse'],
+    downloadLabel: 'Real-Time Voice Transcription — Technical Overview',
+    downloadUrl: import.meta.env.BASE_URL + 'medhaX_Voice_Transcription.pdf',
   },
   {
     title: 'DataChat AI — Conversational Analytics',
@@ -116,6 +118,17 @@ function ProjectCard({ project, index }) {
                   <span className="tag" key={t}>{t}</span>
                 ))}
               </div>
+              {project.downloadUrl && (
+                <a
+                  className="project-download"
+                  href={project.downloadUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={(e) => e.stopPropagation()}
+                >
+                  📄 {project.downloadLabel}
+                </a>
+              )}
             </div>
           </motion.div>
         )}

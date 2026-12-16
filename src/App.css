@@ -490,6 +490,27 @@
 }
 .project-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
 
+.project-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 16px;
+  padding: 10px 18px;
+  background: var(--accent-light);
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+
+.project-download:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
 /* CONTACT */
 .contact-grid {
   display: flex;
